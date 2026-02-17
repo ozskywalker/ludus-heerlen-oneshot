@@ -2,6 +2,8 @@
 
 A digital recreation of an ancient Roman board game discovered in Heerlen, Netherlands (dating to ~100 AD). This is a tactical pursuit-and-evasion game where a team of Hunters tries to trap Prey pieces on a small network board.
 
+### Try it out now: https://ozskywalker.github.io/ludus-heerlen-oneshot/
+
 ## Origin
 
 This project was generated in a single conversation with Claude, Anthropic's AI assistant. The original session can be found here:
